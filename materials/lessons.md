@@ -1,6 +1,6 @@
 # Lessons
 
-*Last updated 30 September 2026*
+*Last updated 22 November 2026*
 
 ## Module 1. Univariate root-finding
 
@@ -69,7 +69,8 @@ Stay tuned.
 
 ## Module 3. Matrix arithmetic and operations
 
-Stay tuned.
+1. Addition, subtraction, multiplication
+2. Identity, zeros, and ones matrix
 
 ## Module 4. Systems of linear algebraic equations
 
