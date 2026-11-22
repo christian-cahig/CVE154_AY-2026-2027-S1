@@ -74,7 +74,27 @@ Stay tuned.
 
 ## Module 4. Systems of linear algebraic equations
 
-Stay tuned.
+1. Matrix-vector notation
+   - Coefficient matrix
+   - RHS vector
+   - Unknowns vector
+   - Augmented matrix
+2. Properties
+   - Existence of solutions
+   - Coefficient matrix (nonsingularity, determinant, conditioning)
+   - Scaling and superposition
+   - Effects of algebraic manipulations on and rearrangement of equations
+   - Diagonal dominance
+3. Triangular (lower, upper) systems
+   - Forward substitution
+   - Backward substitution
+4. Gauss elimination and variants
+   - Reduced row echelon form
+   - Partial pivoting
+   - Gauss-Jordan
+5. LU decomposition and variants
+   - Crout
+   - Doolitle
 
 ## Module 5. Multivariate root-finding
 
